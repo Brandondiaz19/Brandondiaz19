@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hola, soy Brandon Diaz
 
-<!--
-**Brandondiaz19/Brandondiaz19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador Full Stack en Santiago, Chile. Trabajo en aplicaciones web y APIs, con experiencia en prácticas y proyectos personales.
 
-Here are some ideas to get you started:
+## Tecnologías
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Frontend: React, JavaScript y TypeScript. Backend: Node.js y APIs REST. Datos: PostgreSQL y SQL. Herramientas: Git.
+
+## Proyectos públicos
+
+[Teletón — Cada hora cuenta](https://github.com/Brandondiaz19/-teleton-cada-hora-cuenta): desafío Botathon 2026 de planificación asistencial con Python, Blue Prism y Streamlit.
+
+[Vialy](https://github.com/Brandondiaz19/Vialy): prototipo de hackatón desarrollado con Expo.
+
+## Oportunidades
+
+Busco oportunidades junior de desarrollo Full Stack y colaborar en proyectos web.
