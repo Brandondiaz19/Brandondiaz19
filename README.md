@@ -8,8 +8,6 @@ Frontend: React, JavaScript y TypeScript. Backend: Node.js y APIs REST. Datos: P
 
 ## Proyectos públicos
 
-[Teletón — Cada hora cuenta](https://github.com/Brandondiaz19/-teleton-cada-hora-cuenta): desafío Botathon 2026 de planificación asistencial con Python, Blue Prism y Streamlit.
-
 [Vialy](https://github.com/Brandondiaz19/Vialy): prototipo de hackatón desarrollado con Expo.
 
 ## Oportunidades
